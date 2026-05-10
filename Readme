@@ -1,0 +1,122 @@
+# Python Bank System
+
+A simple banking system built using Python and Object-Oriented Programming (OOP) concepts.
+
+## Features
+
+- Create bank accounts
+- Deposit money
+- Withdraw money
+- Balance checking
+- Custom exception handling
+- Inheritance in Python
+- Interest reward account support
+
+---
+
+## Concepts Used
+
+This project demonstrates the following Python concepts:
+
+- Classes and Objects
+- Constructors (`__init__`)
+- Inheritance
+- `super()`
+- Custom Exceptions
+- Try-Except Handling
+- Encapsulation
+- Method Creation
+
+---
+
+## Project Structure
+
+```text
+python-bank-system/
+│
+├── bank.py
+└── README.md
+```
+
+---
+
+## Example Output
+
+```python
+Account 'Vignesh' has the Total '$1000.00'
+
+Successfully deposited the amount of 500
+
+You have Successfully Withdraw the Rupees of 300
+
+Now Your Balance
+Account 'Vignesh' has the Balance '$1200.00'
+```
+
+---
+
+## Example Code
+
+```python
+class BalanceException(Exception):
+    pass
+
+
+class BankAccount:
+
+    def __init__(self, initialamount, accountName):
+        self.balance = initialamount
+        self.Name = accountName
+
+    def deposit(self, amount):
+        self.balance += amount
+
+    def withdraw(self, amount):
+        if amount > self.balance:
+            raise BalanceException("Insufficient Balance")
+
+        self.balance -= amount
+```
+
+---
+
+## How to Run
+
+1. Install Python
+2. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/python-bank-system.git
+```
+
+3. Open the project folder
+
+```bash
+cd python-bank-system
+```
+
+4. Run the program
+
+```bash
+python bank.py
+```
+
+---
+
+## Future Improvements
+
+- Transaction history
+- User authentication
+- ATM simulation
+
+---
+
+## Author
+
+Developed by Vigneshwaran G
+
+---
+
+## License
+
+This project is open-source and available for learning purposes.
